@@ -1,0 +1,12 @@
+2026-03-26T08:11:03Z INFO auth-service login failed for user=admin from 192.168.10.44 reason=invalid password
+2026-03-26T08:11:10Z WARN auth-service login failed for user=admin from 192.168.10.44 reason=invalid password
+2026-03-26T08:11:18Z WARN auth-service login failed for user=finance from 192.168.10.44 reason=invalid credentials
+2026-03-26T08:11:26Z WARN gateway debug=true route=/internal/status trace_id=7af9f00ac31
+2026-03-26T08:11:30Z ERROR payment-service leaked token=sk_live_54GHT7ABCD93QXZ1 in request headers
+2026-03-26T08:11:34Z ERROR db-service Traceback (most recent call last):
+2026-03-26T08:11:34Z ERROR db-service   File "main.py", line 97, in process_transaction
+2026-03-26T08:11:34Z ERROR db-service   File "repository.py", line 21, in unsafe_query
+2026-03-26T08:11:34Z ERROR db-service psycopg2.errors.SyntaxError: syntax error at or near "UNION SELECT"
+2026-03-26T08:11:36Z WARN auth-service username=ops_admin password=P@ssw0rd123 login attempt from 10.0.0.8
+2026-03-26T08:11:39Z INFO edge source_ip=192.168.10.44 destination=/admin/login status=401
+2026-03-26T08:11:42Z INFO edge source_ip=192.168.10.44 destination=/admin/login status=401
